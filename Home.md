@@ -71,21 +71,33 @@ wr
 
 
 ip dhcp excluded-address 10.1.0.1 10.1.0.50
+
 ip dhcp excluded-address 10.1.0.100 10.1.0.254
+
 ip dhcp pool POOL_FORMATION
+
 network 10.1.0.0 255.255.255.0
+
 default-router 10.1.0.254
+
 dns-server 8.8.8.8
+
 exit
 end
 wr
 
 ip dhcp excluded-address 10.1.0.1 10.1.0.100
+
 ip dhcp excluded-address 10.1.0.151 10.1.0.254
+
 ip dhcp pool POOL_FORMATION
+
 network 10.1.0.0 255.255.255.0
+
 default-router 10.1.0.100
+
 dns-server 8.8.8.8
+
 exit
 end
 wr
