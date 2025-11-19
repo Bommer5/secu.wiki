@@ -42,7 +42,7 @@ echo "----------------------------------------"
 Lance l'outil en mode interactif.
 
 ```bash
-sudo yersinia -I
+sudo macof -i ens4
 ```
 
   * **F2** (Mode DHCP) -\> **x** (Attack menu) -\> **Rogue DHCP Server**
@@ -71,4 +71,3 @@ sudo tcpdump -i ens4 -n host 10.1.0.101
 ```
 ```
 
-sudo macof -i ens4
