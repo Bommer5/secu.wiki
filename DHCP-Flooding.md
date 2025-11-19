@@ -19,6 +19,8 @@ sudo ip link set ens4 up
 sudo ip addr add 10.1.0.100/24 dev ens4
 sudo ip route add default via 10.1.0.254 dev ens4
 
+echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward
+
 # Activation du mode Routeur (IP Forwarding)
 echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward
 
