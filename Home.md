@@ -107,20 +107,32 @@ wr
 sudo nano /etc/network/interfaces
 
 auto eth0
+
 iface eth0 inet static
+
     address 10.1.0.1
+
     netmask 255.255.255.0
+
     gateway 10.1.0.254
+
     up echo nameserver 1.1.1.1 > /etc/resolv.conf
+
 
 sudo nano /etc/network/interfaces
 
 auto eth0
+
 iface eth0 inet static
+
     address 10.1.0.100
+
     netmask 255.255.255.0
+
     gateway 10.1.0.254
+
     up echo nameserver 1.1.1.1 > /etc/resolv.conf
+
 
 
 si on veut une ip du dhcp on mets pas de config
