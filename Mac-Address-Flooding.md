@@ -57,7 +57,7 @@ Une fois que la victime a mordu à l'hameçon (IP reçue en .101+), lance ça po
 
 ```bash
 # Voir tout le trafic de la victime (remplacer l'IP)
-sudo tcpdump -i ens4 -n host 10.1.0.101
+sudo tcpdump -i ens4 -n host 10.1.0.51
 ```
 
 **Filtres utiles :**
