@@ -1,1 +1,5 @@
-yo
+
+
+
+
+sudo macof -i ens4
